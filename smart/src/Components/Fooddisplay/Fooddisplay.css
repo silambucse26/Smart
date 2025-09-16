@@ -1,0 +1,76 @@
+.food-display {
+    margin-top: 30px;
+}
+
+.food-display h2 {
+    font-size: max(2vw, 24px);
+    font-weight: 600;
+    text-align: center;
+}
+
+.food-display-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns per row */
+    gap: 10cdpx; /* 1px gap between items */
+    margin-top: 30px;
+    text-align: center;
+}
+
+.food-item {
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    transition: 0.3s;
+    animation: fadeIn 1s;
+    display: flex;
+    flex-direction: column; /* Stack image and text */
+    align-items: center;
+    justify-content: center;
+}
+
+.food-item img {
+    width: 200px; /* Fixed width */
+    height: 200px; /* Fixed height */
+    border-radius: 10px;
+    object-fit: cover; /* Ensures the image fills the box without distortion */
+}
+
+
+.food-item p {
+    margin-top: 5px;
+    font-size: 16px;
+    font-weight: 500;
+}
+@media (max-width: 1200px) {
+    .food-display-list {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns per row */
+    }
+}
+
+@media (max-width: 992px) {
+    .food-display-list {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns per row */
+    }
+}
+
+@media (max-width: 768px) {
+    .food-display-list {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns per row */
+    }
+}
+
+@media (max-width: 480px) {
+    .food-display-list {
+        grid-template-columns: repeat(1, 1fr); /* 1 column per row */
+    }
+    
+    .food-item img {
+        width: 150px; /* Reduce image size */
+        height: 150px;
+    }
+
+    .food-item p {
+        font-size: 14px; /* Adjust font size */
+    }
+}
+
